@@ -1,14 +1,34 @@
-# identifier les erreurs dans le code ou dans les tests et corriger
+# Faire la méthode TDD (Red, Green, Refactor)
 
-**Lancer la suite de test avec :** ` pytest test_code_bug.py --tb=short `
+calculer le prix final d'un achat en appliquant une remise sur le prix final en appliquant une remise sur le prix hors taxes (totalHT).
 
-**Résultat:** 
-Failures : 
-* `test_ajouter` : ça doit ajouter mais dans la fonction on a - au lieu de +.
-**Correction :** remplacer le - par +
+(je dois créer la fonction calculerPrixAvecremise(totalHT, remise) qui calcule le prix après application d'une remise en pourcentage.)
 
-* `test_est_adulte_vrai` : le test dit que 18 ans n'est pas adulte.
-**Correction :** changer la fonction en ajoutant `>=18`
 
-* `test_inexistant` : multiplier est pas définit. (NameError).
-**Correction :** créer la fonction `multiplier(a,b)` et l'importer dans `test_code_bug.py`
+`pytest test_calcul.py --tb=short `
+
+## 1. Test de base:
+Pour un totalHT = 200 et remise = 10, le prix final attendu est 180.
+
+**Étape Red - Écrire les tests**
+Erreur qui s'affiche quand on lance le test : `ERROR collecting test_calcul.py`
+
+**Étape Green - Écrire le code minimum**
+
+
+**Étape Refactor**
+
+## 2. Tests des cas limites:
+**Étape Red - Écrire les tests**
+
+**Étape Green - Écrire le code minimum**
+
+**Étape Refactor**
+
+## 3. Gestion des erreurs
+**Étape Red - Écrire les tests**
+
+**Étape Green - Écrire le code minimum**
+
+**Étape Refactor**
+
