@@ -1,31 +1,16 @@
-# 1. Lecture et analyse
+# validation de mot de passe en TDD
+les mdp doivent respecter les critères de sécurité.
 
-**ce qui est bien fait:**
-les tests couvent des situations réalistes :
-minuscules, espaces avant/après et au milieu, accents, tirets dans le prénom.
+**Format à respecter:** 
+Écrire le test → Le faire échouer (Red) → Implémenter juste ce qu’il faut (Green) → Refactoriser si besoin (Refactor).
 
-**les problèmes rencontrés:**
-* nom de test trop vague (test_full)
-* *6 asserts dans une seule fonction, si le deuxième échoue, on voit pas les suivants.*
-* importe pas à partir du bon nom de fichier
+## critères de mot de passe:
+* Contient au moins 8 caractères
+* Contient au moins une lettre majuscule
+* Contient au moins un chiffre
+* Ne contient pas d’espaces
 
-**des suggestions d'améliorations concrètes:**
-* importer pytest
-
-* importer du bon fichier `identifiant.py`
-
-* séparer le test en plusieurs tests précis bien nommés.
-
-# Corriger les tests
-* test_identifiant_sans_accent():
-
-* test_identifiant_avec_accent_et_espaces():
-
-* test_identifiant_avec_espaces_autour():
-
-* test_identifiant_tout_en_majuscules_et_accent():
-
-* test_identifiant_avec_nom_compose():
-
-* test_identifiant_avec_prenom_accentue():
-
+## Red - j'écris d'abord les tests
+## Green - j'écris la fonction
+`import re`
+`re.search` 
