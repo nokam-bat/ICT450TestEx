@@ -6,6 +6,16 @@ import pytest
 from calcul_prix import calculerPrixAvecRemise
 
 
+# la fonction:
+def calculerPrixAvecRemise(totalHT, remise):
+    if not (isinstance(totalHT, (int, float)) and isinstance(remise, (int, float))):
+        raise TypeError("totalHT et remise doivent être des nombres")
+    if totalHT < 0:
+        raise ValueError("totalHT ne peut pas être négatif")
+    if remise < 0 or remise > 100:
+        raise ValueError("remise doit être entre 0 et 100 inclus")
+    return totalHT * (1 - remise / 100)
+
 # 1. Test de base
 def test_remise_10_pourcent_sur_200():
     # Arrange
