@@ -12,5 +12,12 @@ les mdp doivent respecter les critères de sécurité.
 
 ## Red - j'écris d'abord les tests
 ## Green - j'écris la fonction
-`import re`
-`re.search` 
+`import re` : `re` est un module
+
+`re.search(r"[A-Z]", mdp)` : cherche si mdp contient au moins un caractère entre A et Z (majuscule ASCII). `r` indique une `raw string`
+
+`re.search(r"[a-z]", mdp)` : cherche au moins un caractère entre a et z (minuscule ASCII).
+
+`re.search(r"\d", mdp)` : \d représente un chiffre décimal (0-9), donc ça vérifie la présence d'au moins un chiffre.
+
+Si le motif n'est pas trouvé, re.search(...) retourne None ; not re.search(...) vaut alors True et la fonction renvoie False
