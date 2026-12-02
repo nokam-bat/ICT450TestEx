@@ -1,1 +1,0 @@
-def calculerPrixAvecRemise(totalHT: float, remise: float) => float:
